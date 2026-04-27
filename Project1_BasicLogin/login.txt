@@ -1,0 +1,5 @@
+We will create a Login Page where
+- accept username & password
+- session store
+- redirect to welcome Page
+- logout
