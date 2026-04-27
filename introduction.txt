@@ -1,0 +1,115 @@
+1. INTRODUCTION TO FLASK
+------------------------
+
+Flask is a lightweight and flexible web framework for Python.
+It is used to build web applications, APIs, dashboards, authentication systems,
+AI tools, SaaS products, admin panels, and much more.
+
+Flask is called a "micro-framework" because:
+- It provides only the core features needed for web development.
+- It does not force a specific project structure.
+- Developers can add extensions whenever needed.
+
+Flask is beginner-friendly and highly scalable.
+
+Official Website:
+https://flask.palletsprojects.com/
+
+Created By:
+Armin Ronacher
+
+Language Used:
+Python
+
+Common Use Cases:
+- Portfolio websites
+- REST APIs
+- AI applications
+- Authentication systems
+- Blogging websites
+- SaaS products
+- Dashboards
+- Automation panels
+- Chat applications
+
+------------------------------------------------------------
+
+2. WHY USE FLASK?
+-----------------
+
+Advantages of Flask:
+
+1. Easy to Learn
+   - Simple syntax
+   - Minimal setup
+   - Great for beginners
+
+2. Flexible
+   - No strict architecture
+   - You can structure projects your own way
+
+3. Lightweight
+   - Fast and small
+   - Loads quickly
+
+4. Powerful
+   - Used in production applications
+   - Supports large-scale systems
+
+5. Large Ecosystem
+   - Many extensions available
+
+6. Perfect for APIs
+   - Excellent for backend development
+
+7. AI + ML Integration
+   - Commonly used with AI projects
+
+------------------------------------------------------------
+
+3. INSTALLING FLASK
+-------------------
+
+Step 1: Install Python
+
+Download Python:
+https://python.org
+
+Check Installation:
+> python --version
+
+OR
+
+> python3 --version
+
+------------------------------------------------------------
+
+Step 2: Create Virtual Environment
+
+Windows:
+> python -m venv venv
+
+Mac/Linux:
+> python3 -m venv venv
+
+------------------------------------------------------------
+
+Step 3: Activate Virtual Environment
+
+Windows:
+> venv\\Scripts\\activate
+
+Mac/Linux:
+> source venv/bin/activate
+
+------------------------------------------------------------
+
+Step 4: Install Flask
+
+> pip install flask
+
+Check Installation:
+> pip show flask
+
+------------------------------------------------------------
+
